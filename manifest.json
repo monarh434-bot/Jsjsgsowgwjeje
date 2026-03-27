@@ -1,0 +1,9 @@
+{
+  "name": "RoomCrypt Ultra",
+  "short_name": "RoomCrypt",
+  "display": "standalone",
+  "background_color": "#0e1621",
+  "theme_color": "#17212b",
+  "start_url": "./index.html",
+  "icons": []
+}
